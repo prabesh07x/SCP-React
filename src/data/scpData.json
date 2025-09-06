@@ -1,0 +1,143 @@
+[
+  {
+    "item": "SCP-002",
+    "objectClass": "Euclid",
+    "image": "images/800px-SCP002.jpg",
+    "specialContainmentProcedures": [
+      "SCP-002 is to remain connected to a suitable power supply at all times.",
+      "In case of electrical outage, the emergency barrier is to be closed and the area evacuated.",
+      "Teams of at least two members must remain within 20 meters.",
+      "Personnel below Level 3 are not permitted without authorization."
+    ],
+    "description": [
+      "SCP-002 resembles a tumorous, fleshy growth with an interior that looks like a standard low-rent apartment, furnished with biological materials.",
+      "Independent DNA sequences are found in each object."
+    ],
+    "reference": [
+      "Responsible for the disappearance of seven personnel.",
+      "Has created furnishings from living humans only."
+    ],
+    "discovery": [
+      "Discovered in a small crater in northern Portugal.",
+      "Encased in thick rock, SCP-002 attracted SCP attention due to a radioactive anomaly.",
+      "Initial tests led to the disappearance of several personnel.",
+      "Contained after the termination of General Mulhausen."
+    ],
+    "addendums": [],
+    "chronology": [],
+    "appendices": [],
+    "additionalNotes": []
+  },
+  {
+    "item": "SCP-003",
+    "objectClass": "Euclid",
+    "image": null,
+    "specialContainmentProcedures": [
+      "SCP-003 is to be maintained at no less than 35°C and ideally above 100°C.",
+      "Personnel must be examined for parasites.",
+      "SCP-003-1 must remain in contact with SCP-003-2.",
+      "Any change in rune activity must be reported."
+    ],
+    "description": [
+      "SCP-003 consists of SCP-003-1 (a chitinous, motherboard-like organism) and SCP-003-2 (a rune-inscribed stone tablet).",
+      "SCP-003-1 grows when below 35°C and templates itself off living organisms.",
+      "Growth can be temporarily inhibited by radiation emitted from SCP-003-2."
+    ],
+    "reference": [],
+    "discovery": [],
+    "addendums": [
+      "Addendum 003-01: SCP-003-1 confirmed sentient; maintain 1 km distance from [DATA EXPUNGED].",
+      "Addendum 003-02: SCP-003-2's power loss exacerbated; procedures continue under O5-10 orders.",
+      "Addendum 003-03: SCP-003-1 growth incident; returned to normal in 21 minutes 7 seconds after restoring power and temperature.",
+      "Addendum 003-04: Repeated growth; SCP-003-1 formed humanoid structure and vocalized.",
+      "Addendum 003-05: O5-10 removed from O5 Council; procedures suspended."
+    ],
+    "chronology": [],
+    "appendices": [],
+    "additionalNotes": []
+  },
+  {
+    "item": "SCP-004",
+    "objectClass": "Euclid",
+    "image": "images/SCP004_door.jpg",
+    "specialContainmentProcedures": [
+      "SCP-004-2 through -13 require two Level 4 security personnel for handling.",
+      "Level 1 clearance for SCP-004-1; Level 4 for SCP-004-2 to -13.",
+      "Unauthorized removal of keys is grounds for termination."
+    ],
+    "description": [
+      "SCP-004 consists of a wooden barn door (SCP-004-1) and twelve rusted keys (SCP-004-2 to -13).",
+      "Keys can open the door to alternate dimensions with hostile physics.",
+      "Space-time anomalies and temporal displacements observed."
+    ],
+    "reference": [],
+    "discovery": [],
+    "addendums": [],
+    "chronology": [
+      "07/02/1949: Juveniles discover the door and keys; one goes missing.",
+      "07/03/1949: Severed body parts found; SCP Foundation intervenes.",
+      "07/04/1949: Tests with 12 Class D personnel; only two survive.",
+      "07/16/1949: Juvenile suspects terminated.",
+      "08/02/1949: Area declared hazardous; fences erected.",
+      "12/01/1950: Space-time anomalies confirmed; testing suspended.",
+      "07/02/19██: SCP-004-CAS01 reappears.",
+      "07/04/19██: SCP-004-CAS02 appears.",
+      "03/21/1999: Construction inside SCP-004-1 begins (Site-62).",
+      "04/21/1999: Site-62 expanded for emergency storage and SCP database.",
+      "09/25/2000: Site-62 operational.",
+      "01/25/2001: Personnel required to reside on-site due to anomalies.",
+      "08/14/2003: Blackout; personnel sense massive green creature."
+    ],
+    "appendices": [
+      "Appendix A: SCP-004-12 causes catatonia; only 4 of 16 survived.",
+      "Appendix B: SCP-004-14, large wooden box inside manager's office, has extra-dimensional storage properties."
+    ],
+    "additionalNotes": []
+  },
+  {
+    "item": "SCP-005",
+    "objectClass": "Safe",
+    "image": "images/SCP-005.jpg",
+    "specialContainmentProcedures": [
+      "Approval of at least one Level 4 personnel is required for removal from containment."
+    ],
+    "description": [
+      "SCP-005 appears as an ornate key from the 1920s.",
+      "It can open almost any mechanical or digital lock.",
+      "Effective even when locks are disguised, although about 50% of heavily disguised locks resist it."
+    ],
+    "reference": [],
+    "discovery": [],
+    "addendums": [],
+    "chronology": [],
+    "appendices": [],
+    "additionalNotes": [
+      "Can replace lost security passes under Level 4 supervision.",
+      "Cannot be used for personal purposes.",
+      "Removal from compound results in immediate termination."
+    ]
+  },
+  {
+    "item": "SCP-006",
+    "objectClass": "Safe",
+    "image": null,
+    "specialContainmentProcedures": [
+      "Personnel interacting with SCP-006 must wear Class VI BNC suits.",
+      "Follow briefing protocols.",
+      "Follow strict transfer and containment rules.",
+      "Contact with SCP-006 liquid requires O5 approval.",
+      "In case of contact, personnel may be terminated after study."
+    ],
+    "description": [
+      "SCP-006 is a spring located 60 km west of Astrakhan.",
+      "Its water grants enhanced cellular regeneration, tissue repair, and immune system function.",
+      "Tested on humans and higher primates with similar effects; reptiles and birds mostly unaffected."
+    ],
+    "reference": [],
+    "discovery": [],
+    "addendums": [],
+    "chronology": [],
+    "appendices": [],
+    "additionalNotes": []
+  }
+]
